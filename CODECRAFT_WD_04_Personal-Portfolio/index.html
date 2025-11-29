@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tayyab Zaman - Frontend Developer</title>
+  
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="font-poppins bg-gray-50 text-gray-800">
+
+  <!-- Navbar -->
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-md border-b border-gray-200 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-6 flex justify-between items-center h-20">
+      <a href="#" class="text-2xl font-bold">
+        <span class="text-gray-800">Tayyab</span><span class="text-blue-600">Zaman</span>
+      </a>
+      
+      <ul class="hidden md:flex space-x-10">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <button id="menu-btn" class="md:hidden text-2xl">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg border-t">
+      <a href="#home" class="block px-6 py-4 hover:bg-gray-100 border-b">Home</a>
+      <a href="#about" class="block px-6 py-4 hover:bg-gray-100 border-b">About</a>
+      <a href="#skills" class="block px-6 py-4 hover:bg-gray-100 border-b">Skills</a>
+      <a href="#projects" class="block px-6 py-4 hover:bg-gray-100 border-b">Projects</a>
+      <a href="#contact" class="block px-6 py-4 hover:bg-gray-100">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="min-h-screen flex items-center justify-center bg-gradient-to-br from-blue-50 to-indigo-100">
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+      <div class="text-center md:text-left">
+        <p class="text-lg text-blue-600 font-medium mb-2">Hello, I'm</p>
+        <h1 class="text-5xl md:text-6xl font-bold mb-4">
+          <span id="typing-name">Tayyab Zaman</span>
+        </h1>
+        <p class="text-2xl text-gray-700 mb-6" id="typing-role">Frontend Developer</p>
+        <p class="text-lg text-gray-600 mb-8 max-w-lg">
+          Passionate about crafting beautiful, responsive, and interactive web experiences using modern technologies.
+        </p>
+        
+        <div class="flex gap-4 justify-center md:justify-start mb-8">
+          <a href="#contact" class="btn-primary">Hire Me</a>
+          <a href="#projects" class="btn-secondary">View Projects</a>
+        </div>
+
+        <div class="flex gap-6 justify-center md:justify-start text-3xl">
+          <a href="https://github.com/Tayyabzaman1357" target="_blank" class="text-gray-600 hover:text-blue-600 transition"><i class="fab fa-github"></i></a>
+          <a href="https://linkedin.com/in/tayyab-zaman" target="_blank" class="text-gray-600 hover:text-blue-600 transition"><i class="fab fa-linkedin"></i></a>
+          <a href="#" class="text-gray-600 hover:text-blue-600 transition"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+
+      <div class="flex justify-center">
+        <img src="tayyab.png" alt="Tayyab Zaman" class="w-80 h-80 rounded-full object-cover shadow-2xl border-8 border-white">
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-24 bg-white fade-in">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-4xl md:text-5xl font-bold text-center mb-16">About Me</h2>
+      <div class="grid md:grid-cols-2 gap-16 items-center">
+        <div>
+          <h3 class="text-3xl font-bold text-blue-600 mb-4">Frontend Developer from Karachi, Pakistan</h3>
+          <p class="text-lg text-gray-600 mb-6">
+            I'm a passionate frontend developer who loves turning ideas into reality with clean, efficient code and pixel-perfect designs.
+          </p>
+          <p class="text-lg text-gray-600 mb-6">
+            I've built everything from OLX clones to interactive quiz apps, parallax websites, and responsive dashboards. I specialize in HTML5, CSS3, JavaScript, React, and modern frameworks like Tailwind CSS.
+          </p>
+          <p class="text-lg text-gray-600">
+            Currently open to freelance, full-time, or collaboration opportunities.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-3 gap-6 text-center">
+          <div class="bg-gradient-to-br from-blue-500 to-indigo-600 text-white p-8 rounded-2xl shadow-lg">
+            <h4 class="text-4xl font-bold">30+</h4>
+            <p class="mt-2">Projects</p>
+          </div>
+          <div class="bg-gradient-to-br from-purple-500 to-pink-600 text-white p-8 rounded-2xl shadow-lg">
+            <h4 class="text-4xl font-bold">2+</h4>
+            <p class="mt-2">Years Experience</p>
+          </div>
+          <div class="bg-gradient-to-br from-green-500 to-teal-600 text-white p-8 rounded-2xl shadow-lg">
+            <h4 class="text-4xl font-bold">33+</h4>
+            <p class="mt-2">GitHub Repos</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="py-24 bg-gray-50 fade-in">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-4xl md:text-5xl font-bold text-center mb-16">Technical Skills</h2>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-10">
+        <div class="skill-card"><i class="fab fa-html5 text-orange-600"></i> <span>HTML5</span></div>
+        <div class="skill-card"><i class="fab fa-css3-alt text-blue-600"></i> <span>CSS3</span></div>
+        <div class="skill-card"><i class="fab fa-js-square text-yellow-500"></i> <span>JavaScript</span></div>
+        <div class="skill-card"><i class="fab fa-react text-cyan-500"></i> <span>React</span></div>
+        <div class="skill-card"><i class="fab fa-bootstrap text-purple-600"></i> <span>Bootstrap</span></div>
+        <div class="skill-card text-teal-500"><i class="fas fa-wind"></i> <span>Tailwind</span></div>
+        <div class="skill-card"><i class="fab fa-git-alt text-orange-600"></i> <span>Git & GitHub</span></div>
+        <div class="skill-card text-red-600"><i class="fas fa-fire"></i> <span>Firebase</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="py-24 bg-white fade-in">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-4xl md:text-5xl font-bold text-center mb-6">Featured Projects</h2>
+      <p class="text-center text-gray-600 mb-16 max-w-2xl mx-auto">Here are some of my best works. More available on GitHub!</p>
+
+      <div class="grid md:grid-cols-3 gap-10">
+        <div class="project-card">
+          <div class="bg-gray-200 border-2 border-dashed rounded-xl w-full h-48 mb-4"></div>
+          <h3 class="text-2xl font-bold mb-2">OLX Clone</h3>
+          <p class="text-gray-600 mb-4">Fully responsive marketplace with search, categories & ad posting form.</p>
+          <div class="flex gap-4">
+            <a href="https://tayyabzaman1357.github.io/OLX-Clone/" target="_blank" class="text-blue-600 font-semibold hover:underline">Live →</a>
+            <a href="https://github.com/Tayyabzaman1357/OLX-Clone" target="_blank" class="text-gray-600 hover:underline">Code</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="bg-gray-200 border-2 border-dashed rounded-xl w-full h-48 mb-4"></div>
+          <h3 class="text-2xl font-bold mb-2">Interactive Quiz App</h3>
+          <p class="text-gray-600 mb-4">Dynamic quiz with scoring, timer, and instant feedback using vanilla JS.</p>
+          <div class="flex gap-4">
+            <a href="https://tayyabzaman1357.github.io/Quiz-App/" target="_blank" class="text-blue-600 font-semibold hover:underline">Live →</a>
+            <a href="https://github.com/Tayyabzaman1357/Quiz-App" target="_blank" class="text-gray-600 hover:underline">Code</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="bg-gray-200 border-2 border-dashed rounded-xl w-full h-48 mb-4"></div>
+          <h3 class="text-2xl font-bold mb-2">Parallax Website</h3>
+          <p class="text-gray-600 mb-4">Beautiful parallax scrolling effect using pure CSS & smooth animations.</p>
+          <div class="flex gap-4">
+            <a href="https://tayyabzaman1357.github.io/Parallex-assigment/" target="_blank" class="text-blue-600 font-semibold hover:underline">Live →</a>
+            <a href="https://github.com/Tayyabzaman1357/Parallex-assigment" target="_blank" class="text-gray-600 hover:underline">Code</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-12">
+        <a href="https://github.com/Tayyabzaman1357" target="_blank" class="btn-primary text-lg px-10">View All Projects</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-24 bg-gray-50 fade-in">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-4xl md:text-5xl font-bold text-center mb-16">Get In Touch</h2>
+      <div class="grid md:grid-cols-2 gap-16">
+        <div>
+          <h3 class="text-3xl font-bold text-blue-600 mb-6">Let's Build Something Amazing!</h3>
+          <p class="text-lg text-gray-600 mb-10">Have a project in mind? I'm available for freelance work and collaborations.</p>
+
+          <div class="space-y-6">
+            <div class="flex items-center gap-4">
+              <div class="w-14 h-14 bg-blue-100 rounded-full flex items-center justify-center text-blue-600 text-xl">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div>
+                <p class="font-semibold">Email</p>
+                <a href="mailto:tayyabzaman807@gmail.com" class="text-blue-600 hover:underline">tayyabzaman807@gmail.com</a>
+              </div>
+            </div>
+            <div class="flex items-center gap-4">
+              <div class="w-14 h-14 bg-blue-100 rounded-full flex items-center justify-center text-blue-600 text-xl">
+                <i class="fas fa-phone"></i>
+              </div>
+              <div>
+                <p class="font-semibold">Phone</p>
+                <p>+92 310 3250549</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-4">
+              <div class="w-14 h-14 bg-blue-100 rounded-full flex items-center justify-center text-blue-600 text-xl">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div>
+                <p class="font-semibold">Location</p>
+                <p>Karachi, Pakistan</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form id="contact-form" class="bg-white p-10 rounded-2xl shadow-xl">
+          <input type="text" placeholder="Your Name" required class="w-full mb-6 px-6 py-4 border border-gray-300 rounded-lg focus:border-blue-500 focus:outline-none transition">
+          <input type="email" placeholder="Your Email" required class="w-full mb-6 px-6 py-4 border border-gray-300 rounded-lg focus:border-blue-500 focus:outline-none transition">
+          <textarea rows="6" placeholder="Your Message" required class="w-full mb-6 px-6 py-4 border border-gray-300 rounded-lg focus:border-blue-500 focus:outline-none transition"></textarea>
+          <button type="submit" class="btn-primary w-full text-lg py-4">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white py-12">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <p>&copy; 2025 Tayyab Zaman. All Rights Reserved.</p>
+      <p class="mt-2"><a href="https://github.com/Tayyabzaman1357" target="_blank" class="text-blue-400 hover:underline">GitHub</a> • Built with ❤️ and Code</p>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top -->
+  <button id="scroll-to-top" class="fixed bottom-8 right-8 bg-blue-600 text-white w-14 h-14 rounded-full shadow-lg flex items-center justify-center text-2xl opacity-0 invisible transition-all duration-300 z-50">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="Script.js"></script>
+</body>
+</html>

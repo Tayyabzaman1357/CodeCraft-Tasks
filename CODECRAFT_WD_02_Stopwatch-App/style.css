@@ -1,0 +1,109 @@
+/* Reset and fonts */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background: #fff;
+    padding: 40px 30px;
+    border-radius: 15px;
+    text-align: center;
+    width: 360px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.container:hover {
+    transform: translateY(-5px);
+}
+
+h1 {
+    font-size: 32px;
+    color: #333;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+#display {
+    font-size: 48px;
+    font-weight: 700;
+    color: #2575fc;
+    margin-bottom: 25px;
+    letter-spacing: 2px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.buttons button {
+    flex: 1 1 45%;
+    padding: 12px 0;
+    border: none;
+    outline: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+    color: white;
+}
+
+#start {
+    background: #28a745;
+}
+
+#pause {
+    background: #ffc107;
+    color: #333;
+}
+
+#reset {
+    background: #dc3545;
+}
+
+#lap {
+    background: #17a2b8;
+}
+
+.buttons button:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+}
+
+#laps {
+    max-height: 200px;
+    overflow-y: auto;
+    text-align: left;
+    padding-right: 5px;
+}
+
+#laps li {
+    background: #f1f1f1;
+    padding: 10px 12px;
+    margin-bottom: 8px;
+    border-left: 5px solid #2575fc;
+    border-radius: 5px;
+    font-size: 15px;
+    color: #333;
+    transition: all 0.2s ease;
+}
+
+#laps li:hover {
+    background: #e0e0e0;
+}
